@@ -1,7 +1,7 @@
 ## About GRandom
 GRandom is a library that generates RNG objects. These objects provide support for seeded generation of floats and ints
 
-## Capability `net`
+## Capability `random`
 
 ### Info
 - ID: ![alt text][sh] `random`
