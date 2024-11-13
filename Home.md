@@ -3,7 +3,7 @@ All functions and realm-specific arguments will be marked with either ![alt text
 
 ### Load Order
 -------------------
-Thorium loads on lua instance startup and calls the ![shared][sh] `ThoriumReady` hook when it has been loaded.
+Thorium loads on lua instance startup and calls the ![shared][sh] `ThoriumReady` hook when it has been loaded.<br>
 You can read more about it here and how to get started: [Getting started](https://github.com/Def-Try/thorium/wiki/Getting-started)
 
 ### Features and functions:
