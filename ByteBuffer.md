@@ -1,5 +1,18 @@
+## About ByteBuffers
 ByteBuffers are written in pure Lua, simular to file-objects and store their data in a string.
 They offer support for booleans, integers, floats, doubles, strings, Colors, Vectors, Angles, Tables, VarInts, has multiple additional features and can read/write at the same time.
+
+## Capability `buffer`
+
+### Info
+- ID: `buffer`
+- Accessed with: `thorium.gbuffer`
+
+### Functions
+`gbuffer.New(o: table?) -> ByteBuffer` \
+Creates new ByteBuffer
+
+--------
 
 ## Class `ByteBuffer`
 
