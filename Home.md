@@ -8,6 +8,7 @@ You can read more about it here and how to get started: [Getting started](https:
 
 ### Features and functions:
 -------------------
+- **[Thorium Core Functions](ThoriumCore)**
 - **[ByteBuffer - Binary Data Handle](ByteBuffer)**
 - **[G-Net - Better Net Abstraction](GNet)**
 - **[G-Locale - Localisation Module](GLocale)**
