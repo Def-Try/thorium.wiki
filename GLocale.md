@@ -9,11 +9,15 @@ Default `language` library is a library in gmod that ~~for some ungodly reason~~
 
 ### Functions
 
-`GLocale.Add(placeholder: string, fulltext: string, lang: string|nil)` \
+![alt text][sh] `GLocale.Add(placeholder: string, fulltext: string, lang: string|nil)` \
 Add a translation string manually
 
-`GLocale.LoadFromFile(filepath: string, gamepath: string, lang: string|nil)` \
+![alt text][sh] `GLocale.LoadFromFile(filepath: string, gamepath: string, lang: string|nil)` \
 Load translation strings from properties file
 
-`GLocale.Localize(text: string, lang: string|nil) -> localized: string` \
+![alt text][sh] `GLocale.Localize(text: string, lang: string|nil) -> localized: string` \
 Localize string. In string `text`, parts starting with "#" will be replaced with appropriate translation strings
+
+[sv]: https://i.imgur.com/ms7VOvb.png "Server"
+[sh]: https://i.imgur.com/OEu9WCI.png "Shared"
+[cl]: https://i.imgur.com/Ob2t9EU.png "Client"
