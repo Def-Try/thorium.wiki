@@ -4,6 +4,7 @@
 
 ---
 ## Features:
+- **[Thorium Core Functions](ThoriumCore)**
 - **[ByteBuffer - Binary Data Handle](ByteBuffer)**
 - **[G-Net - Better Net Abstraction](GNet)**
 - **[G-Locale - Localisation Module](GLocale)**
