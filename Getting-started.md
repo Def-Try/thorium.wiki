@@ -3,6 +3,7 @@ Thorium is built to work with multiple addons. It's loaded once on session start
 ### Installing
 Thorium should be treated as an addon you simply add to your collection to minimize amount of lua files sent to client.
 However, Thorium can be included in your own addon as well by building a non-conflicting "namespaced" version of it and including it instead.
+
 -----------------
 
 ### How to use
@@ -13,6 +14,7 @@ hook.Add("ThoriumReady", "MyAddon.ThoriumStart", function()
     -- ...our code there...
 end)
 ```
+
 -----------------
 
 ### The `thorium.` shortcut
@@ -25,6 +27,8 @@ buffer:WriteStringNT("hello, world")
 thorium.file.Write("test.txt", buffer)
 Log("lua/autorun/thorium_init.lua is located in addon \"%s\"", thorium.file.WhereIs("lua/autorun/thorium_init.lua"))
 ```
+
+-----------------
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
