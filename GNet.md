@@ -39,7 +39,7 @@ Reads entity from buffer. Reads 2 bytes.
 --------
 ### Writing functions
 
-![alt text][sh] `NetHandle.WriteEntity(self: NetHandle, ent: Entity) -> self: ByteBuffer` \
+![alt text][sh] `NetHandle.WriteEntity(self: NetHandle, ent: Entity) -> self: NetHandle` \
 Writes entity to buffer. Writes 2 bytes.
 
 
