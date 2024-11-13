@@ -17,7 +17,7 @@ Adds a net message handler. Only one receiver can be used to receive the message
 If message was received from another ![alt text][cl] client, "p2p_" should be appended to the beginning <br>
 Callback arguments: `function(handle: NetHandle, size: integer, from: Player|Entity|nil)`
 
-![alt text][sh] `GNet.Send(handle: ByteBuffer|NetHandle, target: string|Entity|Player, docompress: boolean?, dochunk: boolean?)` \
+![alt text][sh] `GNet.Send(handle: NetHandle, target: string|Entity|Player, docompress: boolean?, dochunk: boolean?)` \
 Sends a NetHandle over network  <br>
 If on ![alt text][cl] client, and target is not set, set to `Entity(0)` or "SERVER" will send to server.  <br>
 If on ![alt text][sv] server, and target is set to "BROADCAST", will broadcast to everyone  <br>
