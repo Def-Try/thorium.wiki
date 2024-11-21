@@ -1,5 +1,5 @@
 ## About GNet
-GNet is a better abstraction over default gmod `net` library. It's pure lua and does not use any remove server - everything is done with default `net`. It offers support for automatic data compression and chunking - theoretically allowing for transfer of infinite amount of data.
+GNet is a better abstraction over default gmod `net` library. It's pure lua and does not use any remote server - everything is done with default `net`. It offers support for automatic data compression and chunking - theoretically allowing for transfer of infinite amount of data.
 
 ## Capability `net`
 
