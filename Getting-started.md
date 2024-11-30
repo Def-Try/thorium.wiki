@@ -1,4 +1,4 @@
-Thorium is built to work with multiple addons. It's loaded once on session startup and calls ![alt text][sh] `ThoriumReady` to let addons initialize their features that use Thorium.
+Thorium is built to work with multiple addons. When your addon needs thorium, use `require` to load thorium in your addon. It will be only loaded *once*, even if `require` is called multiple times.
 
 ### Installing
 Thorium should be treated as an addon you simply add to your collection to minimize amount of lua files sent to client.
@@ -7,12 +7,12 @@ However, Thorium can be included in your own addon as well by building a non-con
 -----------------
 
 ### How to use
-You can use the ![alt text][sh] `ThoriumReady` (or ![alt text][sh] `ThoriumReady_NAMESPACE` in namespaced version) hook to know when Thorium has started.
+Add `require("thorium")` at the top of your file to request thorium loading:
 ```lua
-hook.Add("ThoriumReady", "MyAddon.ThoriumStart", function()
-    Log("Thorium started!")
-    -- ...our code there...
-end)
+require("thorium")
+
+Log("Thorium started!")
+-- ...our code there...
 ```
 
 -----------------
