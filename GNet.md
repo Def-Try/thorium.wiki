@@ -26,15 +26,14 @@ Called when chunked network message was fully received.
 ![alt text][sh] `GNet.Start(message: string) -> NetHandle` \
 Creates new NetHandle
 
-![alt text][sh] `GNet.Receive(message: string, callback: function)` \
+![alt text][sh] `GNet.Receive(message: string, callback: fun(handle: NetHandle, size: integer, from: Player|nil))` \
 Adds a net message handler. Only one receiver can be used to receive the message <br>
-If message was received from another ![alt text][cl] client, "p2p_" should be appended to the beginning <br>
-Callback arguments: `function(handle: NetHandle, size: integer, from: Player|Entity|nil)`
+If message was received from another ![alt text][cl] client, "p2p_" should be appended to the beginning
 
-![alt text][sh] `GNet.Send(handle: NetHandle, target: string|Entity|Player, docompress: boolean?, dochunk: boolean?, callbacks: table?) -> number|nil` \
+![alt text][sh] `GNet.Send(handle: NetHandle, target: Entity|Player|"SERVER"|"BROADCAST|nil, docompress: boolean?, dochunk: boolean?, callbacks: table?) -> number|nil` \
 Sends a NetHandle over network  <br>
-If on ![alt text][cl] client, and target is not set, set to `Entity(0)` or "SERVER" will send to server.  <br>
-If on ![alt text][sv] server, and target is set to "BROADCAST", will broadcast to everyone  <br>
+If on ![alt text][cl] client, and target is not set, set to `Entity(0)` or "SERVER" will send to server. <br>
+If on ![alt text][sv] server, and target is set to "BROADCAST", will broadcast to everyone. <br>
 If callbacks table is supplied, function with key "progress" gets called every time that new chunk is transmitted. (arguments are message, handle, and pointer)  <br>
 If callbacks table is supplied, function with key "done" gets called once every fragment of message was transmitted. (arguments are message and handle)  <br>
 Returns transfer id or nil, if transfer was completed immediately  <br>
@@ -42,7 +41,10 @@ Returns transfer id or nil, if transfer was completed immediately  <br>
 ![alt text][sh] `GNet.GetByTransferID(transid: number) -> NetHandle|nil` \
 Gets NetHandle by transfer ID. If you are going to use this function, please note that
 - it's your responsibility to keep pointer in the right place after your code returns.
-- GNet network messages are not validated on other end
+- GNet network messages are not validated on other end, changing data in handle will result in corruption
+
+![alt text][sh] `GNet.GetReceiver(message: string) -> fun(handle: NetHandle, size: integer, from: Player|nil)`
+Gets GNet message handler. Only one receiver can be used to receive the message
 
 --------
 
